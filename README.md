@@ -31,7 +31,7 @@ The work is still in progress.
 | 2 | Bitwise functions | Complete | [#2](https://github.com/kkostia/comp-theory-labs/issues/2) |
 | 3 | Round constants | Complete | [#3](https://github.com/kkostia/comp-theory-labs/issues/3) |
 | 4 | Message padding and blocks | Complete | [#4](https://github.com/kkostia/comp-theory-labs/issues/4) |
-| 5 | Compression function | In progress | [#5](https://github.com/kkostia/comp-theory-labs/issues/5) |
+| 5 | Compression function | Complete | [#5](https://github.com/kkostia/comp-theory-labs/issues/5) |
 | 6 | Full SHA-256 | Not started | [#6](https://github.com/kkostia/comp-theory-labs/issues/6) |
 
 ## How to run
@@ -80,6 +80,10 @@ In Jupyter, choose **Kernel → Restart Kernel and Run All Cells**. The cells mu
 - [Merkle–Damgård construction](https://en.wikipedia.org/wiki/Merkle%E2%80%93Damg%C3%A5rd_construction): the block-by-block design SHA-256 follows.
 - [Damgård, A Design Principle for Hash Functions](https://doi.org/10.1007/0-387-34805-0_21) and [Merkle, One Way Hash Functions and DES](https://doi.org/10.1007/0-387-34805-0_40): why the length is added in the padding.
 - [Length extension attack](https://en.wikipedia.org/wiki/Length_extension_attack) and [HMAC (RFC 2104)](https://www.rfc-editor.org/rfc/rfc2104): what the padding does not protect against.
+- [NIST worked examples for one block](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256.pdf) and [for two blocks](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256_2.pdf): the values I check each round and each block against.
+- [Davies–Meyer](https://en.wikipedia.org/wiki/One-way_compression_function#Davies%E2%80%93Meyer): why the old hash state is added back after the 64 rounds.
+- [Avalanche effect](https://en.wikipedia.org/wiki/Avalanche_effect): why one changed bit should change about half of the output.
+- [SHA-2 cryptanalysis](https://en.wikipedia.org/wiki/SHA-2#Cryptanalysis_and_validation): the best known attacks only work on reduced versions.
 
 ## Author
 
