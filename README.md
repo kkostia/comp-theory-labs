@@ -84,6 +84,11 @@ In Jupyter, choose **Kernel → Restart Kernel and Run All Cells**. The cells mu
 - [Davies–Meyer](https://en.wikipedia.org/wiki/One-way_compression_function#Davies%E2%80%93Meyer): why the old hash state is added back after the 64 rounds.
 - [Avalanche effect](https://en.wikipedia.org/wiki/Avalanche_effect): why one changed bit should change about half of the output.
 - [SHA-2 cryptanalysis](https://en.wikipedia.org/wiki/SHA-2#Cryptanalysis_and_validation): the best known attacks only work on reduced versions.
+- [Python hashlib](https://docs.python.org/3/library/hashlib.html): the SHA-256 I compare my version with.
+- [Intel SHA Extensions](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sha-extensions.html): CPU instructions that make SHA-256 fast.
+- [Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf): proof of work with SHA-256.
+- [Git hash function transition](https://git-scm.com/docs/hash-function-transition): Git moving from SHA-1 to SHA-256.
+- [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html): why passwords need slow hashes, not SHA-256.
 
 ## Author
 
