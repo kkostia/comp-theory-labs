@@ -1,14 +1,15 @@
 # Computational Theory: SHA-256
 
 This is my project for the Computational Theory module at ATU Galway.
-I am building the [SHA-256](https://doi.org/10.6028/NIST.FIPS.180-4) hash function step by step using Python and NumPy, with short explanations and tests in a Jupyter notebook.
+I built the [SHA-256](https://doi.org/10.6028/NIST.FIPS.180-4) hash function step by step using Python and NumPy, with short explanations and tests in a Jupyter notebook.
 
-The work is still in progress.
+All six problems are complete. The final `sha256()` function gives the same hash as Python's `hashlib` on every input I tested.
 
 ## Contents
 
 - [Repository structure](#repository-structure)
 - [Progress](#progress)
+- [Example](#example)
 - [How to run](#how-to-run)
 - [Dependencies](#dependencies)
 - [References](#references)
@@ -32,7 +33,18 @@ The work is still in progress.
 | 3 | Round constants | Complete | [#3](https://github.com/kkostia/comp-theory-labs/issues/3) |
 | 4 | Message padding and blocks | Complete | [#4](https://github.com/kkostia/comp-theory-labs/issues/4) |
 | 5 | Compression function | Complete | [#5](https://github.com/kkostia/comp-theory-labs/issues/5) |
-| 6 | Full SHA-256 | Not started | [#6](https://github.com/kkostia/comp-theory-labs/issues/6) |
+| 6 | Full SHA-256 | Complete | [#6](https://github.com/kkostia/comp-theory-labs/issues/6) |
+
+## Example
+
+After running the notebook, `sha256` takes bytes and returns 64 lowercase hex characters:
+
+```python
+>>> sha256(b"abc")
+'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'
+```
+
+This is the example from the standard, and the same as `hashlib.sha256(b"abc").hexdigest()`.
 
 ## How to run
 
@@ -51,7 +63,7 @@ If the `jupyter` command is not found, Jupyter is installed but not on your `PAT
 python -m notebook problems.ipynb
 ```
 
-In Jupyter, choose **Kernel → Restart Kernel and Run All Cells**. The cells must run from top to bottom, because later problems use functions from earlier ones. The whole notebook runs in a few seconds.
+In Jupyter, choose **Kernel → Restart Kernel and Run All Cells**. The cells must run from top to bottom, because later problems use functions from earlier ones. The whole notebook runs in under a minute. Most of that time is the test that hashes one million bytes.
 
 ## Dependencies
 
